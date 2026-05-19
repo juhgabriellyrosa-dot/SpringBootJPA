@@ -1,0 +1,166 @@
+{
+  "info": {
+    "name": "API Eventos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Cadastrar Evento",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Campeonato de Games\",\n  \"organizador\": \"Atlética Tech\",\n  \"categoria\": \"GAMES\",\n  \"local\": \"Laboratório 03\",\n  \"dataEvento\": \"2026-05-20\",\n  \"valorIngresso\": 0.0,\n  \"vagasDisponiveis\": 40\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/eventos/cadastrar",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "cadastrar"]
+        }
+      }
+    },
+    {
+      "name": "2. Listar Todos os Eventos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/listar",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "listar"]
+        }
+      }
+    },
+    {
+      "name": "3. Buscar Evento por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/buscar/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "buscar", "1"]
+        }
+      }
+    },
+    {
+      "name": "4. Atualizar Evento",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Campeonato de Games - ATUALIZADO\",\n  \"organizador\": \"Atlética Tech\",\n  \"categoria\": \"GAMES\",\n  \"local\": \"Laboratório 05\",\n  \"dataEvento\": \"2026-05-25\",\n  \"valorIngresso\": 10.0,\n  \"vagasDisponiveis\": 50,\n  \"status\": \"ABERTO\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/eventos/atualizar/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "atualizar", "1"]
+        }
+      }
+    },
+    {
+      "name": "5. Encerrar Evento",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/encerrar/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "encerrar", "1"]
+        }
+      }
+    },
+    {
+      "name": "6. Filtrar Eventos Abertos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/abertos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "abertos"]
+        }
+      }
+    },
+    {
+      "name": "7. Filtrar por Categoria",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/categoria/GAMES",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "categoria", "GAMES"]
+        }
+      }
+    },
+    {
+      "name": "8. Filtrar por Organizador",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/organizador/Atlética Tech",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "organizador", "Atlética Tech"]
+        }
+      }
+    },
+    {
+      "name": "9. Listar Eventos Abertos por Data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/data",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "data"]
+        }
+      }
+    },
+    {
+      "name": "10. Remover Evento",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/eventos/remover/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["eventos", "remover", "1"]
+        }
+      }
+    }
+  ]
+}
